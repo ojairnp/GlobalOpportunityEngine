@@ -1,1 +1,1 @@
-{"json":[{"id":1,"ts":"2026-12-25T22:47:34.000Z","actor":"system","action":"pipeline_run","detail":"Pipeline completo en 613.4s — 46 con precios, 13 sin datos, quotes: coinlore=100 coingecko=8 cnbc=16"}],"meta":{"values":{"0.ts":["Date"]},"v":1}}
+{"json":[{"id":1,"ts":"2026-12-26T05:21:38.000Z","actor":"system","action":"pipeline_run","detail":"Pipeline completo en 614.1s — 46 con precios, 13 sin datos, quotes: coinlore=100 coingecko=8 cnbc=16"}],"meta":{"values":{"0.ts":["Date"]},"v":1}}
